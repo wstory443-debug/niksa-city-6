@@ -1,0 +1,7 @@
+{
+  "appId": "com.niksa.city6",
+  "appName": "NIKSA CITY 6",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}

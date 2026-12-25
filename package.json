@@ -1,0 +1,19 @@
+{
+  "name": "niksa-city-6",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NIKSA CITY 6 Android wrapper",
+  "scripts": {
+    "android:add": "cap add android",
+    "sync": "cap sync android",
+    "open:android": "cap open android",
+    "build:web": "cap copy android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
